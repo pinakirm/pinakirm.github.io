@@ -14,7 +14,7 @@ nav_order: 6
   }
 </style>
 
-14 semesters across 8 unique courses; served twice as Head GTA for graduate-level courses.
+14 semesters across 8 unique courses; served thrice as Head GTA for graduate-level courses.
 
 
 | Course | Title | Term | Instructor | Level | Role | Units Led |
