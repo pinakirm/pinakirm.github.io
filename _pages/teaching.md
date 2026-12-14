@@ -7,6 +7,13 @@ nav: true
 nav_order: 6
 ---
 
+<style>
+  table td:nth-child(3),
+  table th:nth-child(3) {
+    white-space: nowrap;
+  }
+</style>
+
 14 semesters across 8 unique courses; served twice as Head GTA for graduate-level courses.
 
 
@@ -18,7 +25,7 @@ nav_order: 6
 | **CS 25100** | **Data Structures & Algorithms** | Spring 2019 | Melanie Lotz | UG | UTA | 2[^labs] |
 | | | Fall 2019 | Dr. Gustavo Rodriguez-Rivera | UG | UTA | 1[^labs] |
 | | | Fall 2021 | Dr. Andres Bejarano | UG | GTA | 1[^labs] |
-| **CS 36100** | **Great Issues in Computer Science** | Spring 2026 | Dr. Jeffrey Turkstra | UG | GTA | — |
+| **CS 36100** | **Great Issues in Computer Science** | Spring 2027 | Dr. Jeffrey Turkstra | UG | GTA | — |
 | **CS 44100** | **Data Science Capstone** | Spring 2025 | Dr. Anthony Bergstrom | UG | GTA | 4[^teams] |
 | | | Spring 2026 | Dr. Mary Anne Smart | UG | GTA | 4[^teams] |
 | **CS 57100** | **Artificial Intelligence** | [Fall 2022](https://www.cs.purdue.edu/homes/clifton/cs57100/) | Dr. Chris Clifton | G | GTA | — |
