@@ -8,8 +8,8 @@ nav_order: 6
 ---
 
 <style>
-  table td:nth-child(3),
-  table th:nth-child(3) {
+  table td:nth-child(4),
+  table th:nth-child(4) {
     white-space: nowrap;
   }
 </style>
@@ -21,7 +21,7 @@ nav_order: 6
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
 | **CS 17600** | **Data Engineering in Python** | Spring 2023 | Dr. Anthony Bergstrom | UG | GTA | 1[^labs] |
 | | | Spring 2024 | Dr. Anthony Bergstrom | UG | GTA | 2[^labs] |
-| **CS/STAT 24200** | **Introduction to Data Science** | Fall 2024 | Dr. Anthony Bergstrom | UG | GTA | 2[^labs] |
+| **CS/STAT 24200** | **Introduction to Data Science** | Fall 2024 | Dr. Anthony Bergstrom | UG | GTA | 1[^labs] |
 | **CS 25100** | **Data Structures & Algorithms** | Spring 2019 | Melanie Lotz | UG | UTA | 2[^labs] |
 | | | Fall 2019 | Dr. Gustavo Rodriguez-Rivera | UG | UTA | 1[^labs] |
 | | | Fall 2021 | Dr. Andres Bejarano | UG | GTA | 1[^labs] |
