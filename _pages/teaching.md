@@ -8,21 +8,23 @@ nav_order: 6
 ---
 
 <style>
-  /* Prevent wrapping in Term (3rd) and Title (2nd) columns */
+  /* Prevent wrapping in Title (2nd), Term (3rd), and Instructor (4th) columns */
   .post table td:nth-child(2),
   .post table th:nth-child(2),
   .post table td:nth-child(3),
-  .post table th:nth-child(3) {
+  .post table th:nth-child(3),
+  .post table td:nth-child(4),
+  .post table th:nth-child(4) {
     white-space: nowrap;
   }
 
-  /* Optional: keep Head GTA (6th) and CS/STAT 24200 (1st) on one line too */
+  /* Optional: keep Course (1st) and Role (6th) on one line too */
   .post table td:nth-child(1),
   .post table td:nth-child(6) {
     white-space: nowrap;
   }
 
-  /* Allow horizontal scrolling on narrow screens if the table gets wider */
+  /* Allow horizontal scrolling on narrow screens */
   .post table {
     display: block;
     overflow-x: auto;
